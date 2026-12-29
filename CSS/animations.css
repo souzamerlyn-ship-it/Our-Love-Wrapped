@@ -1,1 +1,230 @@
 
+/* =========================================
+   OUR LOVE WRAPPED
+   Animations
+========================================= */
+
+/* 01. ENTRADA DAS TELAS */
+
+@keyframes screenEnter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.screen.active {
+    animation: screenEnter 0.7s ease both;
+}
+
+
+/* 02. ENTRADA DOS ELEMENTOS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.opening-content > * {
+    animation: fadeUp 0.8s ease both;
+}
+
+.opening-content > *:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.opening-content > *:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.opening-content > *:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.opening-content > *:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+.opening-content > *:nth-child(5) {
+    animation-delay: 0.7s;
+}
+
+.opening-content > *:nth-child(6) {
+    animation-delay: 0.85s;
+}
+
+
+/* 03. CAPA DO ÁLBUM */
+
+@keyframes coverFloat {
+    0%, 100% {
+        transform: rotate(-4deg) translateY(0);
+    }
+
+    50% {
+        transform: rotate(-2deg) translateY(-10px);
+    }
+}
+
+.cover-art {
+    animation: coverFloat 5s ease-in-out infinite;
+}
+
+
+/* 04. DECORAÇÕES */
+
+@keyframes gentleRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.opening-decoration {
+    animation: gentleRotate 18s linear infinite;
+}
+
+
+/* 05. PULSAÇÃO DO CORAÇÃO */
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.12);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.08);
+    }
+}
+
+.ending-symbol {
+    animation: heartbeat 2.5s ease-in-out infinite;
+}
+
+
+/* 06. ENTRADA DOS CARTÕES */
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.stat-card,
+.memory-card,
+.little-card {
+    animation: cardAppear 0.7s ease both;
+}
+
+.stat-card:nth-child(2),
+.memory-card:nth-child(2),
+.little-card:nth-child(2) {
+    animation-delay: 0.12s;
+}
+
+.stat-card:nth-child(3),
+.memory-card:nth-child(3),
+.little-card:nth-child(3) {
+    animation-delay: 0.24s;
+}
+
+.stat-card:nth-child(4),
+.memory-card:nth-child(4),
+.little-card:nth-child(4) {
+    animation-delay: 0.36s;
+}
+
+
+/* 07. MOVIMENTO DO BOTÃO */
+
+@keyframes buttonPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(220,169,173,0.25);
+    }
+
+    50% {
+        box-shadow: 0 0 0 9px rgba(220,169,173,0);
+    }
+}
+
+.opening .primary-button {
+    animation: buttonPulse 3s ease-in-out infinite;
+}
+
+
+/* 08. MOVIMENTO DA NOTA MUSICAL */
+
+@keyframes musicBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+.music-control.playing .music-icon {
+    animation: musicBounce 0.7s ease-in-out infinite;
+}
+
+
+/* 09. ENTRADA DA CARTA */
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform: translateY(25px) rotate(1deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotate(0);
+    }
+}
+
+.letter-paper {
+    animation: letterOpen 1s ease both;
+}
+
+
+/* 10. ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+    .cover-art,
+    .opening-decoration,
+    .ending-symbol,
+    .music-control.playing .music-icon,
+    .opening .primary-button {
+        animation: none;
+    }
+}
