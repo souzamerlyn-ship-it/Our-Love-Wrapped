@@ -1,1 +1,548 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#35121f">
+
+    <meta name="description" content="Every love has a story. This one is ours.">
+
+    <title>Our Love Wrapped ♡</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- CONFIGURAÇÕES E SCRIPTS -->
+    <script src="js/config.js" defer></script>
+    <script src="js/music.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ELEMENTOS DECORATIVOS -->
+    <div class="background-texture" aria-hidden="true"></div>
+
+    <!-- CONTROLE DE MÚSICA -->
+    <button class="music-control" id="music-button" aria-label="Tocar música">
+        <span class="music-icon">♫</span>
+        <span class="music-label">Play our song</span>
+    </button>
+
+    <audio id="background-music" loop>
+        <source src="ativos/audio/musica.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+
+    <main id="app">
+
+        <!-- 01. ABERTURA -->
+        <section class="screen opening active" id="opening">
+
+            <div class="opening-decoration decoration-top">
+                ✳
+            </div>
+
+            <div class="opening-content">
+
+                <span class="eyebrow">
+                    A LITTLE STORY ABOUT US
+                </span>
+
+                <div class="cover-art">
+                    <div class="cover-inner">
+                        <span class="cover-small">THE SOUNDTRACK OF</span>
+                        <h2>Our<br><i>Love.</i></h2>
+                        <span class="cover-year">LOVE EDITION · 2026</span>
+                    </div>
+                </div>
+
+                <h1>
+                    Our Love
+                    <span>Wrapped.</span>
+                </h1>
+
+                <p>
+                    Every love has a story.<br>
+                    This one is ours.
+                </p>
+
+                <button class="primary-button" id="start-button">
+                    Discover our story
+                    <span>↗</span>
+                </button>
+
+                <span class="edition">
+                    MADE WITH LOVE ♡
+                </span>
+
+            </div>
+
+            <div class="opening-decoration decoration-bottom">
+                ✳
+            </div>
+
+        </section>
+
+
+        <!-- 02. NOSSA HISTÓRIA -->
+        <section class="screen story" id="story">
+
+            <div class="section-header">
+                <span class="eyebrow">TRACK 01 · THE BEGINNING</span>
+                <span class="track-number">01 / 07</span>
+            </div>
+
+            <div class="section-content">
+
+                <span class="small-label">IT ALL STARTED ON</span>
+
+                <h2 class="date-title">
+                    25.10.2025
+                </h2>
+
+                <div class="separator">✳</div>
+
+                <h3>
+                    The day our<br>
+                    story began.
+                </h3>
+
+                <p class="section-description">
+                    Some dates become more than just numbers.
+                    They become the beginning of everything.
+                </p>
+
+                <div class="relationship-counter">
+
+                    <span class="counter-label">
+                        TIME WE'VE BEEN TOGETHER
+                    </span>
+
+                    <div class="counter-grid">
+
+                        <div class="counter-item">
+                            <strong id="days">000</strong>
+                            <span>days</span>
+                        </div>
+
+                        <div class="counter-item">
+                            <strong id="hours">00</strong>
+                            <span>hours</span>
+                        </div>
+
+                        <div class="counter-item">
+                            <strong id="minutes">00</strong>
+                            <span>minutes</span>
+                        </div>
+
+                        <div class="counter-item">
+                            <strong id="seconds">00</strong>
+                            <span>seconds</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="next-button" data-next="numbers">
+                Next chapter →
+            </button>
+
+        </section>
+
+
+        <!-- 03. NOSSOS NÚMEROS -->
+        <section class="screen numbers" id="numbers">
+
+            <div class="section-header">
+                <span class="eyebrow">TRACK 02 · THE NUMBERS</span>
+                <span class="track-number">02 / 07</span>
+            </div>
+
+            <div class="section-content">
+
+                <span class="small-label">
+                    OUR LOVE IN NUMBERS
+                </span>
+
+                <h2>
+                    More than<br>
+                    <i>just numbers.</i>
+                </h2>
+
+                <p class="section-description">
+                    A little collection of things
+                    that make our story special.
+                </p>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+                        <span class="stat-icon">♡</span>
+                        <strong id="stat-days">000</strong>
+                        <span>days together</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <span class="stat-icon">♫</span>
+                        <strong>∞</strong>
+                        <span>songs shared</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <span class="stat-icon">☼</span>
+                        <strong>100%</strong>
+                        <span>my favorite person</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <span class="stat-icon">✳</span>
+                        <strong>1</strong>
+                        <span>unique love story</span>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <button class="next-button" data-next="soundtrack">
+                Next chapter →
+            </button>
+
+        </section>
+
+
+        <!-- 04. NOSSA TRILHA SONORA -->
+        <section class="screen soundtrack" id="soundtrack">
+
+            <div class="section-header">
+                <span class="eyebrow">TRACK 03 · OUR SOUNDTRACK</span>
+                <span class="track-number">03 / 07</span>
+            </div>
+
+            <div class="section-content">
+
+                <span class="small-label">
+                    IF OUR LOVE WAS A SONG...
+                </span>
+
+                <h2>
+                    It would<br>
+                    sound like <i>this.</i>
+                </h2>
+
+                <div class="album-card">
+
+                    <div class="album-cover">
+                        <div class="album-cover-content">
+                            <span>OUR</span>
+                            <strong>SOUNDTRACK</strong>
+                            <span>♡</span>
+                        </div>
+                    </div>
+
+                    <div class="song-information">
+
+                        <div>
+                            <span class="song-label">OUR SPECIAL SONG</span>
+                            <h3>Young and Beautiful</h3>
+                            <p>Lana Del Rey</p>
+                        </div>
+
+                        <span class="song-note">♫</span>
+
+                    </div>
+
+                </div>
+
+                <p class="section-description">
+                    Some songs remind us of people.
+                    This one will always remind me of you.
+                </p>
+
+            </div>
+
+            <button class="next-button" data-next="memories">
+                Next chapter →
+            </button>
+
+        </section>
+
+
+        <!-- 05. NOSSAS MEMÓRIAS -->
+        <section class="screen memories" id="memories">
+
+            <div class="section-header">
+                <span class="eyebrow">TRACK 04 · THE MEMORIES</span>
+                <span class="track-number">04 / 07</span>
+            </div>
+
+            <div class="section-content">
+
+                <span class="small-label">
+                    LITTLE MOMENTS, BIG MEMORIES
+                </span>
+
+                <h2>
+                    Our favorite<br>
+                    <i>moments.</i>
+                </h2>
+
+                <p class="section-description">
+                    A few pieces of our story,
+                    saved forever.
+                </p>
+
+                <div class="memory-gallery">
+
+                    <figure class="memory-card">
+                        <div class="memory-photo photo-one">
+                            <img
+                                src="ativos/imagens/memoria1.jpg"
+                                alt="Nossa primeira memória"
+                                loading="lazy"
+                            >
+                        </div>
+                        <figcaption>
+                            <span>01</span>
+                            The beginning ♡
+                        </figcaption>
+                    </figure>
+
+                    <figure class="memory-card">
+                        <div class="memory-photo photo-two">
+                            <img
+                                src="ativos/imagens/memoria2.jpg"
+                                alt="Um momento especial"
+                                loading="lazy"
+                            >
+                        </div>
+                        <figcaption>
+                            <span>02</span>
+                            A day to remember
+                        </figcaption>
+                    </figure>
+
+                    <figure class="memory-card">
+                        <div class="memory-photo photo-three">
+                            <img
+                                src="ativos/imagens/memoria3.jpg"
+                                alt="Mais uma lembrança nossa"
+                                loading="lazy"
+                            >
+                        </div>
+                        <figcaption>
+                            <span>03</span>
+                            Just us
+                        </figcaption>
+                    </figure>
+
+                    <figure class="memory-card">
+                        <div class="memory-photo photo-four">
+                            <img
+                                src="ativos/imagens/memoria4.jpg"
+                                alt="Uma lembrança especial"
+                                loading="lazy"
+                            >
+                        </div>
+                        <figcaption>
+                            <span>04</span>
+                            Forever in my heart
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+
+            <button class="next-button" data-next="little-things">
+                Next chapter →
+            </button>
+
+        </section>
+
+
+        <!-- 06. NOSSAS PEQUENAS COISAS -->
+        <section class="screen little-things" id="little-things">
+
+            <div class="section-header">
+                <span class="eyebrow">TRACK 05 · THE LITTLE THINGS</span>
+                <span class="track-number">05 / 07</span>
+            </div>
+
+            <div class="section-content">
+
+                <span class="small-label">
+                    THE THINGS THAT MAKE US... US
+                </span>
+
+                <h2>
+                    Our little<br>
+                    <i>universe.</i>
+                </h2>
+
+                <p class="section-description">
+                    The jokes, the habits, the details...
+                    all the little things I love.
+                </p>
+
+                <div class="little-things-list">
+
+                    <article class="little-card">
+                        <span class="little-icon">♡</span>
+                        <div>
+                            <h3>Our favorite thing</h3>
+                            <p>Being together, even doing nothing.</p>
+                        </div>
+                    </article>
+
+                    <article class="little-card">
+                        <span class="little-icon">☼</span>
+                        <div>
+                            <h3>Our kind of happiness</h3>
+                            <p>Laughing at things only we understand.</p>
+                        </div>
+                    </article>
+
+                    <article class="little-card">
+                        <span class="little-icon">♫</span>
+                        <div>
+                            <h3>Our soundtrack</h3>
+                            <p>Every song that reminds us of each other.</p>
+                        </div>
+                    </article>
+
+                    <article class="little-card">
+                        <span class="little-icon">✳</span>
+                        <div>
+                            <h3>Our favorite place</h3>
+                            <p>Anywhere, as long as we're together.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <button class="next-button" data-next="letter">
+                One last thing →
+            </button>
+
+        </section>
+
+
+        <!-- 07. CARTA FINAL -->
+        <section class="screen letter" id="letter">
+
+            <div class="section-header">
+                <span class="eyebrow">FINAL TRACK · THE LETTER</span>
+                <span class="track-number">06 / 07</span>
+            </div>
+
+            <div class="section-content">
+
+                <span class="small-label">
+                    BEFORE THE MUSIC ENDS...
+                </span>
+
+                <h2>
+                    A letter<br>
+                    <i>for you.</i>
+                </h2>
+
+                <div class="letter-paper">
+
+                    <span class="letter-decoration">♡</span>
+
+                    <p class="letter-greeting">
+                        My love,
+                    </p>
+
+                    <p class="letter-text">
+                        If I could choose again,
+                        I would choose you.
+                    </p>
+
+                    <p class="letter-text">
+                        Thank you for being part of my story,
+                        for every laugh, every memory and
+                        every little moment we've shared.
+                    </p>
+
+                    <p class="letter-text">
+                        I hope this is just one of the many
+                        chapters we'll write together.
+                    </p>
+
+                    <p class="letter-signature">
+                        With all my love,
+                        <br>
+                        Yours ♡
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="next-button" data-next="ending">
+                The end? →
+            </button>
+
+        </section>
+
+
+        <!-- 08. ENCERRAMENTO -->
+        <section class="screen ending" id="ending">
+
+            <div class="ending-content">
+
+                <span class="eyebrow">
+                    END OF THE PLAYLIST
+                </span>
+
+                <div class="ending-symbol">♡</div>
+
+                <h2>
+                    To be<br>
+                    <i>continued...</i>
+                </h2>
+
+                <p>
+                    The best part of our story<br>
+                    is that it's still being written.
+                </p>
+
+                <span class="ending-date">
+                    OUR LOVE STORY · 2026
+                </span>
+
+                <button class="restart-button" id="restart-button">
+                    ↺ Relive our story
+                </button>
+
+            </div>
+
+            <footer class="site-footer">
+                Made with love ♡
+            </footer>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
