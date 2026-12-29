@@ -1,1 +1,317 @@
 
+/* =========================================
+   OUR LOVE WRAPPED
+   Responsive Design
+========================================= */
+
+
+/* TABLETS */
+
+@media screen and (max-width: 900px) {
+
+    .screen {
+        padding: 45px 6%;
+    }
+
+    .section-content {
+        margin: 50px auto;
+    }
+
+    .section-content h2 {
+        font-size: clamp(40px, 8vw, 65px);
+    }
+
+    .memory-gallery {
+        gap: 18px;
+    }
+
+}
+
+
+/* CELULARES */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .screen {
+        min-height: 100svh;
+        padding: 85px 22px 35px;
+    }
+
+    .section-header {
+        gap: 10px;
+    }
+
+    .eyebrow,
+    .track-number {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .section-content {
+        margin: 45px auto;
+    }
+
+    .section-content h2 {
+        font-size: clamp(38px, 11vw, 55px);
+    }
+
+    .section-description {
+        max-width: 320px;
+        font-size: 12px;
+    }
+
+
+    /* ABERTURA */
+
+    .opening {
+        padding: 65px 22px;
+    }
+
+    .opening .eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .cover-art {
+        width: 185px;
+        height: 185px;
+        margin-bottom: 30px;
+    }
+
+    .cover-inner h2 {
+        font-size: 43px;
+    }
+
+    .opening h1 {
+        font-size: 43px;
+    }
+
+    .opening p {
+        font-size: 12px;
+    }
+
+    .opening-decoration {
+        font-size: 20px;
+    }
+
+    .decoration-top {
+        top: 7%;
+        left: 8%;
+    }
+
+    .decoration-bottom {
+        bottom: 7%;
+        right: 8%;
+    }
+
+
+    /* MÚSICA */
+
+    .music-control {
+        top: 15px;
+        right: 15px;
+        padding: 8px 12px;
+    }
+
+    .music-label {
+        font-size: 9px;
+    }
+
+
+    /* HISTÓRIA */
+
+    .date-title {
+        font-size: 46px;
+        letter-spacing: -1px;
+    }
+
+    .story .section-content h3 {
+        font-size: 27px;
+    }
+
+    .relationship-counter {
+        padding: 20px 8px;
+    }
+
+    .counter-grid {
+        gap: 5px;
+    }
+
+    .counter-item strong {
+        font-size: 27px;
+    }
+
+    .counter-item span {
+        font-size: 9px;
+    }
+
+
+    /* ESTATÍSTICAS */
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat-card {
+        min-height: 135px;
+        padding: 15px 8px;
+    }
+
+    .stat-card strong {
+        font-size: 29px;
+    }
+
+    .stat-card > span:last-child {
+        font-size: 9px;
+    }
+
+
+    /* TRILHA SONORA */
+
+    .album-card {
+        padding: 13px;
+    }
+
+    .song-information h3 {
+        font-size: 18px;
+    }
+
+
+    /* MEMÓRIAS */
+
+    .memory-gallery {
+        gap: 12px;
+    }
+
+    .memory-card {
+        padding: 8px 8px 12px;
+    }
+
+    .memory-card figcaption {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .memory-card figcaption span {
+        font-size: 8px;
+    }
+
+
+    /* PEQUENAS COISAS */
+
+    .little-card {
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .little-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .little-card h3 {
+        font-size: 15px;
+    }
+
+    .little-card p {
+        font-size: 10px;
+    }
+
+
+    /* CARTA */
+
+    .letter-paper {
+        padding: 27px 22px;
+    }
+
+    .letter-greeting {
+        font-size: 20px;
+    }
+
+    .letter-text {
+        font-size: 14px;
+    }
+
+    .letter-signature {
+        font-size: 16px;
+    }
+
+
+    /* BOTÕES */
+
+    .primary-button {
+        padding: 15px 20px;
+        font-size: 10px;
+    }
+
+    .next-button {
+        padding: 13px 18px;
+        font-size: 9px;
+    }
+
+    .ending h2 {
+        font-size: 53px;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media screen and (max-width: 360px) {
+
+    .screen {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .opening h1 {
+        font-size: 36px;
+    }
+
+    .cover-art {
+        width: 160px;
+        height: 160px;
+    }
+
+    .cover-inner h2 {
+        font-size: 37px;
+    }
+
+    .section-content h2 {
+        font-size: 36px;
+    }
+
+    .counter-item strong {
+        font-size: 23px;
+    }
+
+    .memory-gallery {
+        gap: 8px;
+    }
+
+    .memory-card figcaption {
+        font-size: 10px;
+    }
+
+}
+
+
+/* COMPUTADORES GRANDES */
+
+@media screen and (min-width: 1200px) {
+
+    .section-content {
+        margin-top: 70px;
+        margin-bottom: 70px;
+    }
+
+    .memory-gallery {
+        gap: 30px;
+    }
+
+}
