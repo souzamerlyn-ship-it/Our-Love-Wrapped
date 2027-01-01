@@ -934,3 +934,15 @@ img {
         animation-iteration-count: 1 !important;
     }
 }
+/* Correção do botão na página Soundtrack */
+.soundtrack .next-button {
+    background: var(--cream);
+    color: var(--wine-dark);
+    border: 1px solid var(--cream);
+}
+
+.soundtrack .next-button:hover {
+    background: var(--pink-light);
+    color: var(--wine-dark);
+    border-color: var(--pink-light);
+}
