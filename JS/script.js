@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 01. CONFIGURAÇÕES
     // =====================================
 
-    const config = window.loveConfig || loveConfig;
+    const config = window.loveConfig;
 
     const screens = document.querySelectorAll(".screen");
 
