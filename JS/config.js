@@ -29,23 +29,24 @@ window.loveConfig = {
     },
 
     photos: [
-        {
-            file: "ativos/imagens/memoria1.jpg",
-            description: "The beginning ♡"
-        },
-        {
-            file: "ativos/imagens/memoria2.jpg",
-            description: "A day to remember"
-        },
-        {
-            file: "ativos/imagens/memoria3.jpg",
-            description: "Just us"
-        },
-        {
-            file: "ativos/imagens/memoria4.jpg",
-            description: "Forever in my heart"
-        }
-    ],
+    photos: [
+    {
+        file: "assets/imagens/photo1.jpg",
+        description: "The beginning ♡"
+    },
+    {
+        file: "assets/imagens/photo2.jpg",
+        description: "A day to remember"
+    },
+    {
+        file: "assets/imagens/photo3.jpg",
+        description: "Just us"
+    },
+    {
+        file: "assets/imagens/photo4.jpg",
+        description: "Forever in my heart"
+    }
+],
 
     littleThings: [
         {
