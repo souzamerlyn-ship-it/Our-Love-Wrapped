@@ -54,8 +54,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (startButton) {
 
         startButton.addEventListener("click", () => {
-            showScreen("story");
-        });
+    console.log("Botão inicial clicado!");
+    showScreen("story");
+});
 
     }
 
