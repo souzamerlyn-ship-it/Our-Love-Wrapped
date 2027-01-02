@@ -10,66 +10,54 @@ document.addEventListener("DOMContentLoaded", () => {
     const musicButton = document.getElementById("music-button");
     const musicLabel = document.querySelector(".music-label");
 
-    // Verifica se os elementos existem
     if (!music || !musicButton) {
+        console.error("Elementos de música não encontrados.");
         return;
     }
 
-    // Estado inicial
     music.volume = 0.5;
 
-    musicButton.classList.remove("playing");
+    function updateButton(isPlaying) {
 
-    // FUNÇÃO DE TOCAR
+        musicButton.classList.toggle("playing", isPlaying);
+
+        musicButton.setAttribute(
+            "aria-label",
+            isPlaying ? "Pausar música" : "Tocar música"
+        );
+
+        if (musicLabel) {
+            musicLabel.textContent = isPlaying
+                ? "Pause our song"
+                : "Play our song";
+        }
+
+    }
+
     async function playMusic() {
 
         try {
 
             await music.play();
-
-            musicButton.classList.add("playing");
-
-            musicButton.setAttribute(
-                "aria-label",
-                "Pausar música"
-            );
-
-            if (musicLabel) {
-                musicLabel.textContent = "Pause our song";
-            }
+            updateButton(true);
 
         } catch (error) {
 
-            console.error(
-                "Não foi possível reproduzir a música:",
-                error
-            );
+            console.error("Erro ao tocar música:", error);
+
+            updateButton(false);
 
         }
 
     }
 
-
-    // FUNÇÃO DE PAUSAR
     function pauseMusic() {
 
         music.pause();
-
-        musicButton.classList.remove("playing");
-
-        musicButton.setAttribute(
-            "aria-label",
-            "Tocar música"
-        );
-
-        if (musicLabel) {
-            musicLabel.textContent = "Play our song";
-        }
+        updateButton(false);
 
     }
 
-
-    // BOTÃO DE CONTROLE
     musicButton.addEventListener("click", () => {
 
         if (music.paused) {
@@ -80,19 +68,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
+    music.addEventListener("play", () => updateButton(true));
 
-    // ATUALIZA CASO A MÚSICA TERMINE OU SEJA PAUSADA
-    music.addEventListener("pause", () => {
+    music.addEventListener("pause", () => updateButton(false));
 
-        musicButton.classList.remove("playing");
+    music.addEventListener("error", () => {
 
-    });
-
-
-    music.addEventListener("play", () => {
-
-        musicButton.classList.add("playing");
+        console.error(
+            "Erro ao carregar o arquivo de áudio:",
+            music.error
+        );
 
     });
+
+    updateButton(false);
 
 });
